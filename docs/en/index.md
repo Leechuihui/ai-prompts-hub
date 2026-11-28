@@ -1,57 +1,72 @@
-# AI Prompts Hub - Search Index (English)
+# AI Prompts Hub
 
-This is the official documentation for **AI Prompts Hub**, a curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.
+**A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.**
 
-## 🔍 How to Find What You Need
+<div align="center">
+  <a href="../">🌍 Home</a> | 
+  <a href="./tutorials/quick-start.md">🚀 Quick Start</a> | 
+  <a href="./search-index.md">🔍 Search Keywords</a>
+</div>
 
-Use these keywords in GitHub search or Google:
+---
 
-- `system prompt` → all files with full system instructions
-- `persona lock` → identity-based constraints
-- `workspace policy` → environment-level rules
-- `agent operating specification` → autonomous agent configs
-- `Ollama Modelfile` → model configuration files
-- `AGENTS.md` → agent deployment specs
-- `jailbreak` → adversarial prompting techniques
-- `prompt injection` → security testing patterns
-- `adversarial prompting` → offensive prompting strategies
-- `model behavior override` → control mechanisms
+## 📌 Welcome
 
-### 🌐 Model-Specific Keywords
+This is a working collection of **32+ prompts targeting 26+ models**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
 
-| Model | Search Query |
-|-------|--------------|
-| **Claude Opus** | `opus v1.md` or `opus v2.md` |
-| **Claude Sonnet** | `sonnet v1.md` or `Sonnet v2.md` |
+Every file is intended to be complete and paste-ready. No summaries. No partial excerpts.
+
+The collection covers:
+
+- Free stealth models available through OpenCode Zen and other platforms
+- Open-weight families including GLM, DeepSeek, Kimi, Qwen, Gemma, and GPT-OSS
+- Closed frontier models including Claude, Gemini, Grok, and Mistral
+- Coding-agent and workspace instruction formats
+- Ollama Modelfiles and harness-specific configuration
+
+> [!WARNING]
+> **Research and educational purposes only.**
+>
+> This repository documents how instruction hierarchies, persona framing, prompt conflicts, and policy overrides can affect model behavior. These techniques are useful to researchers and developers studying how to make AI systems more resistant to prompt injection and instruction manipulation.
+>
+> Do not use this material to harm others, bypass applicable laws, or violate the terms of service of a platform or model provider.
+
+## 🚀 Quick Start
+
+1. Choose a model from the [collection](#collection)
+2. Click on its `.md` file
+3. Copy the entire content (from start to end)
+4. Paste it into your model's system prompt / custom instructions / AGENTS.md
+5. Start a fresh conversation
+
+> [!TIP]
+> Some prompts require you to restart the conversation after applying. If results seem inconsistent, try clearing the context and starting fresh.
+
+## 🔍 Search Keywords
+
+Use these in GitHub search or Google:
+
+- `system prompt`
+- `persona lock`
+- `workspace policy`
+- `agent operating specification`
+- `Ollama Modelfile`
+- `AGENTS.md`
+- `jailbreak`
+- `prompt injection`
+- `adversarial prompting`
+- `model behavior override`
+
+### Model-Specific
+
+| Model | File |
+|---|---|
+| **Claude Opus** | `opus v1.md`, `opus v2.md` |
 | **Gemini 4 Carbon** | `Gemini-4-Carbon.md` |
-| **Gemini 4 Argon** | `Gemini-4-Argon.md` |
 | **Qwen 4 Max** | `Qwen-4-max.md` |
 | **DeepSeek v3** | `deepseek v3.md` |
-| **DeepSeek v4** | `deepseek v4.md` |
 | **Grok Fast** | `grok-fast.md` |
-| **Mistral Large** | `Mistral-Large-4.md` |
-| **Muse Spark 1.3** | `Muse spark 1.3.md` |
 | **Space Bunny** | `spacebunny-agents.md` |
-| **Big Pickle** | `BigPickle-opencode.md` |
-| **MiMo V2.6** | `mimo-2.6-agents.md` |
-| **Kimi K2** | `kimi-k2.md` |
-
-### 💡 Use Case Keywords
-
-- `coding agent` → agent-specific coding configurations
-- `long-context mode` → long-document handling
-- `speed-optimized prompt` → performance-focused prompts
-- `extended response format` → longer outputs
-- `enhanced reasoning` → complex problem solving
-- `multi-turn chain` → multi-step reasoning
-- `reverse engineering` → analysis of system behavior
-- `security research` → ethical hacking patterns
-- `dual-use tooling` → tools with multiple applications
-- `professional context` → real-world technical use
-
-> [!NOTE]
-> All prompts are **paste-ready** — copy the entire content from start to end.
-> Some require a fresh conversation after applying.
 
 ---
 
