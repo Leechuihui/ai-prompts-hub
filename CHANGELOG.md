@@ -43,7 +43,8 @@ First public release of the collection under this repository name.
   - `docs/index.md` language gateway
   - `docs/en/` and `docs/zh/`: index, search-keyword reference, quick-start tutorial
 - **Project files**
-  - `LICENSE` — MIT plus a research-use notice for prompt content
+  - `LICENSE` — MIT
+  - `NOTICE` — research-use notice covering prompt content
   - `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md` — each bilingual
   - `CHANGELOG.md` — this file
   - `.gitattributes`, `.editorconfig` — LF normalisation and UTF-8 enforcement

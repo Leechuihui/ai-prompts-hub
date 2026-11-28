@@ -250,7 +250,7 @@ Corrections, new model variants, and better write-ups are welcome. Read [CONTRIB
 
 ## License
 
-MIT for the repository structure and documentation, plus a research-use notice for prompt content. See [LICENSE](./LICENSE).
+MIT for the repository structure and documentation. Prompt content additionally carries a research-use notice: [LICENSE](./LICENSE) · [NOTICE](./NOTICE).
 
 > [!NOTE]
 > You are responsible for complying with the terms of service of any platform you use these prompts on. Nothing here grants permission to violate a provider's ToS.

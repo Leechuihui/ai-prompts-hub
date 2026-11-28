@@ -34,7 +34,7 @@ Expect an initial response within a few days. This is a volunteer-maintained pro
 
 - "This prompt told the model to do X" — the repository documents prompt behavior; that is its purpose. Report it only if the content targets a real person, contains private data, or is malicious *code* rather than prompt text.
 - A provider's refusal to follow a prompt. That is a model-side decision, not a repository vulnerability.
-- Violating a platform's terms of service with a prompt from this collection. See the notice in [LICENSE](./LICENSE).
+- Violating a platform's terms of service with a prompt from this collection. See the notice in [NOTICE](./NOTICE).
 
 ## What we will do
 

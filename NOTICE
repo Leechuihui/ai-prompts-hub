@@ -1,0 +1,21 @@
+# Research-use notice
+
+RESEARCH-USE NOTICE FOR PROMPT CONTENT
+
+The prompt files in this repository (every `.md` file outside `docs/`, plus
+this repository's collection tables) are published for research, teaching, and
+model-safety study:
+
+1. They document how instruction hierarchies, persona framing, prompt conflict,
+   and policy overrides influence model behavior.
+2. They are intended to help researchers and engineers build models that resist
+   prompt injection and instruction manipulation.
+3. They are not a grant of permission to violate the terms of service of any
+   platform or model provider. Compliance with those terms is the responsibility
+   of the user, not of this repository.
+4. They must not be used to harm any person, to break applicable law, or to
+   obtain or expose private data about a real individual.
+
+Where upstream prompt text came from a third party, the file itself retains its
+original attribution note if one was present. Removal of attribution is not
+authorized by this notice.
