@@ -9,7 +9,7 @@
 [![Vendors](https://img.shields.io/badge/vendors-19-6f42c1?style=flat-square)](#collection)
 [![Docs](https://img.shields.io/badge/docs-EN%20%7C%20%E4%B8%AD%E6%96%87-d97706?style=flat-square)](./docs/index.md)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](./CONTRIBUTING.md)
-[![License](https://img.shields.io/badge/license-MIT%20%2B%20research%20notice-blue?style=flat-square)](./LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [Docs](./docs/index.md)
 

@@ -9,7 +9,7 @@
 [![厂商](https://img.shields.io/badge/%E5%8E%82%E5%95%86-19-6f42c1?style=flat-square)](#%E5%90%88%E9%9B%86)
 [![文档](https://img.shields.io/badge/%E6%96%87%E6%A1%A3-EN%20%7C%20%E4%B8%AD%E6%96%87-d97706?style=flat-square)](./docs/index.md)
 [![欢迎 PR](https://img.shields.io/badge/PR-%E6%AC%A2%E8%BF%8E-brightgreen?style=flat-square)](./CONTRIBUTING.md)
-[![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT%20%2B%20%E7%A0%94%E7%A9%B6%E5%A3%B0%E6%98%8E-blue?style=flat-square)](./LICENSE)
+[![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-blue?style=flat-square)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [文档](./docs/index.md)
 
