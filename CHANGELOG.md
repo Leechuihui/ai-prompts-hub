@@ -52,6 +52,8 @@ First public release of the collection under this repository name.
 
 ### Changed
 
+- No hosted website. The documentation is read on github.com under `docs/`; no GitHub Pages site is published.
+
 - Repository republished as **AI Prompts Hub**; upstream author-specific links, star-history badges, and fundraising sections removed from the entry documentation.
 - Collection tables rebuilt against the actual file tree, so every row links to a file that exists.
 - Documentation split into per-language trees with a language switcher at the top of every entry page.
