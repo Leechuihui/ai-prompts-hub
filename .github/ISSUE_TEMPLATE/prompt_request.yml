@@ -1,0 +1,43 @@
+name: Request a model or prompt
+description: Ask for a model that is not covered, or a variant of an existing one.
+title: "[request] "
+labels: ["request"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model name and version
+      placeholder: Mistral Large 5
+    validations:
+      required: true
+  - type: input
+    id: surface
+    attributes:
+      label: Where can it be used?
+      placeholder: API, web app, Ollama, OpenCode Zen
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this model
+      description: What does it do that existing entries do not cover?
+    validations:
+      required: true
+  - type: dropdown
+    id: help
+    attributes:
+      label: Can you contribute it?
+      options:
+        - Yes, I can test and submit a file
+        - Partially — I can test, not write the prompt
+        - No, just requesting
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing files and issues for this model.
+          required: true

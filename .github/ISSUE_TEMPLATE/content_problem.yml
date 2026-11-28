@@ -1,0 +1,47 @@
+name: Content problem / policy concern
+description: A file contains private data, targets a real person, or is otherwise out of scope.
+title: "[content] "
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If the issue involves credentials, private data about a real person, or malicious content,
+        **stop and use the private security advisory link instead** — do not post details publicly.
+        若涉及凭据、真实个人隐私或恶意内容，**请改用私密安全公告**，不要公开贴细节。
+  - type: input
+    id: file
+    attributes:
+      label: File path
+      placeholder: Vendor/model.md
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Reason
+      options:
+        - Contains private or identifying data
+        - Targets a real person or organisation
+        - Credentials or secrets present
+        - Duplicate with no stated difference
+        - Out of scope for the collection
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Detail
+      description: Describe the problem without repeating sensitive content verbatim.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: This report does not itself expose the sensitive content.
+          required: true
+        - label: If credentials are involved, I have already reported it privately.
+          required: false

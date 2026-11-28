@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report / 安全报告
+    url: https://github.com/Leechuihui/ai-prompts-hub/security/advisories/new
+    about: Report private data, credentials, or malicious content privately. / 私密报告隐私数据、凭据或恶意内容。
+  - name: Contributing guide / 投稿指南
+    url: https://github.com/Leechuihui/ai-prompts-hub/blob/main/CONTRIBUTING.md
+    about: Read this before opening a pull request. / 提 PR 前请先读这个。
+  - name: Documentation / 文档
+    url: https://github.com/Leechuihui/ai-prompts-hub/blob/main/docs/index.md
+    about: English and Chinese usage guides. / 中英文使用指南。

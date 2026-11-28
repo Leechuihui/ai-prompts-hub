@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+LICENSE text eol=lf
+
+# Keep verbatim prompt bodies byte-identical: no whitespace normalisation.
+/prompts_preserve_marker_do_not_use.txt -text

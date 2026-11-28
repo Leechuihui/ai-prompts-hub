@@ -1,0 +1,60 @@
+name: Broken prompt or documentation error
+description: A prompt stopped working, a link is dead, or a step in the docs is wrong.
+title: "[fix] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Prompts break when models update — a report is more useful than silence.
+        感谢反馈。模型更新会让提示词失效，报出来比沉默有用。
+  - type: input
+    id: file
+    attributes:
+      label: File path
+      description: Path to the affected file.
+      placeholder: Google/Gemini-4-Carbon.md
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Prompt no longer works on the model
+        - Link is broken
+        - Documentation step is wrong or unclear
+        - Markdown does not render correctly
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What is wrong
+      description: Quote the line or step if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened instead
+      description: If a prompt failed, paste a short excerpt of the model's response and name the model + version.
+    validations:
+      required: false
+  - type: input
+    id: surface
+    attributes:
+      label: Where did you test it?
+      placeholder: gemini.google.com, AI Studio, API via OpenRouter, OpenCode, Ollama
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked that this is not already reported in an open issue.
+          required: true
+        - label: This report contains no private data or credentials.
+          required: true

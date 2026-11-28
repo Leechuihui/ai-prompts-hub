@@ -3,8 +3,8 @@
 **A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.**
 
 <div align="center">
-  <a href="./en/">🌐 English</a> | 
-  <a href="./zh/">🇨🇳 中文</a>
+  <a href="./en/index.md">🌐 English</a> | 
+  <a href="./zh/index.md">🇨🇳 中文</a>
 </div>
 
 ---

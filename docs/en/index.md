@@ -3,7 +3,7 @@
 **A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.**
 
 <div align="center">
-  <a href="../">🌍 Home</a> | 
+  <a href="../index.md">🌍 Home</a> | 
   <a href="./tutorials/quick-start.md">🚀 Quick Start</a> | 
   <a href="./search-index.md">🔍 Search Keywords</a>
 </div>

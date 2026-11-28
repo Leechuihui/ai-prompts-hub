@@ -3,7 +3,7 @@
 **面向前沿、开源权重和免费隐身模型的系统提示词、人格锁、工作区策略和代理操作规范精选合集。**
 
 <div align="center">
-  <a href="../">🌍 首页</a> | 
+  <a href="../index.md">🌍 首页</a> | 
   <a href="./tutorials/quick-start.md">🚀 快速入门</a> | 
   <a href="./search-index.md">🔍 搜索关键词</a>
 </div>
